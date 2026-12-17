@@ -40,7 +40,7 @@ dependencies = [
   # SIN url git+ a proposito: eso exigiria el binario git en la maquina del usuario
   # final, y el `pip install -e .` del primer arranque fallaria ENTERO, no solo para
   # quien use descargas. El instalador vendoriza la wheel (ver package-release.ps1).
-  "fetchflow>=0.2.1",
+  "fetchflow>=0.3.0",
   "numpy>=1.26.0,<3.0.0",
   # Piso 1.24 y no 1.19: la API de plugin EP (register_execution_provider_library,
   # SessionOptions.add_provider_for_devices) no existe antes, y sin ella los
